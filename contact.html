@@ -21,22 +21,7 @@
 </style>
 
 <body>
-   <!-- Navbar -->
-   <div class="w3-bar w3-theme">
-      <a href="home.html" class="w3-bar-item w3-button">Home</a>
-      <a href="experience.html" class="w3-bar-item w3-button">Experiences</a>
-      <div class="w3-dropdown-hover">
-         <button href="projects.html" class="w3-button">
-            Projects <i class="fa fa-caret-down"></i>
-         </button>
-         <div class="w3-dropdown-content w3-card-4 w3-bar-block">
-            <a href="projects.html" class="w3-bar-item w3-button">Personal Projects</a>
-            <a href="projects.html#academic" class="w3-bar-item w3-button">Academic Projects</a>
-         </div>
-      </div>
-      <a href="resume.html" class="w3-bar-item w3-button">Resume</a>
-      <a href="contact.html" class="w3-bar-item w3-button">Contact</a>
-   </div>
+   <!-- include:nav.html -->
    <!-- Main Content -->
    <div class="w3-container">
       <div class="w3-center">
@@ -46,12 +31,12 @@
                for</p>
 <!--
             <div class="w3-container w3-padding-32">
-               <form method="post" action="http://raywu.ca/formmail.php" name="myform">
+               <form method="post" action="https://raywu.ca/formmail.php" name="myform">
                   <input type="hidden" name="env_report"
                      value="REMOTE_HOST,REMOTE_ADDR,HTTP_USER_AGENT,AUTH_TYPE,REMOTE_USER">
                   <input type="hidden" name="recipients" value="me">
-                  <input type="hidden" name="good_url" value="http://raywu.ca/thanks.html">
-                  <input type="hidden" name="bad_url" value="http://raywu.ca/error.html">
+                  <input type="hidden" name="good_url" value="https://raywu.ca/thanks.html">
+                  <input type="hidden" name="bad_url" value="https://raywu.ca/error.html">
                   <input type="text" id="name" name="FullName" placeholder="Name">
                   <input type="text" id="email" name="EmailAddr" placeholder="Email">
                   <textarea type="text" id="message" name="mesg" placeholder="Message"

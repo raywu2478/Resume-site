@@ -19,3 +19,4 @@ formmail.ini
 FileZilla*
 .vscode/*
 *.code-workspace
+dist/
