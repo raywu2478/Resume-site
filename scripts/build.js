@@ -22,6 +22,7 @@ const EXCLUDE = new Set([
    'package.json',
    'package-lock.json',
    'resumesite.xml', // legacy publish profile with credentials - must never be deployed
+   'vECU-Responsibilities.md', // personal reference notes, not part of the site
 ]);
 
 const INCLUDE_RE = /^(\s*)<!--\s*include:(\S+?)\s*-->\s*$/;

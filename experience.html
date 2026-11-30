@@ -31,10 +31,13 @@
          <div class="w3-half">
             <h3>Software Engineer - Virtualization and SIL Integration</h3>
             <h5 style="text-align:left;">Jun 2024 - Present</span></h2>
-               <p>Integrated L4 virtual ECU and virtual subsystem environment to support virtual HIL testing</p>
-               <p>Added CAN, LIN, Ethernet, and GPIO ports to virtual environment according to vehicle network topology</p>
-               <p>Developed automation scripts in Python to automate integration workflow and shared with the team</p>
-               <p>Supported running ITCG test scripts in virtual environment both locally and cloud jobs</p>
+               <p><b>Built and maintain 6 virtual ECU (vECU) co-simulation environments.</b> Take the application team's Synopsys Virtualizer (VDK) releases and expose each ECU's I/O, CAN and Ethernet channels through dSPACE VEOS bridges. This lets AutoVal and Autobot ITCG test scripts from <b>8 engineering domains</b> drive the vECUs end to end: opening TCP connections, injecting network traffic and changing internal ECU variables. Make sure each published package runs smoothly in the program's CI/CD pipeline.</p>
+               <p><b>Lead the daily Ethernet-domain triage call and take part in the Diagnostics and Cybersecurity calls.</b> Review results from the previous night's CI/CD ITCG regression run, check that the results make sense, go through the logs, reproduce failures on a local setup and confirm the root cause.</p>
+               <p><b>Strong at finding root causes and driving fixes across teams.</b> Tell apart failures caused by test scripts, shared libraries and the environment, then send the owning domain team or library team a proposed fix, which cuts down debug cycles across the program.</p>
+               <p><b>Track and close out issues found in debug sessions.</b> Write the Jira tickets on request, organize them and follow up with the owning domain teams until each CI/CD test step error is resolved.</p>
+               <p><b>Standardized pre-release smoke testing (SBT).</b> Combined separate test scripts into one shared suite that checks core vECU package features before each release, so broken builds don't get published.</p>
+               <p><b>Wrote and maintain the vsi_command_helper Python wrapper as a self-initiated project.</b> It wraps each custom VSI command in a simple function that sets up all the parameters. This removed a common source of scripter mistakes and cut down repeat support requests caused by misuse of the low-level library API.</p>
+               <p><b>Help run Agile delivery.</b> Support Scrum ceremonies, keep Jira stories up to date and organize the Jira Align board so features, capabilities and initiatives match the program manager's roadmap.</p>
          </div>
          <div class="w3-half w3-center">
             <img src="magna_logo.png" style="width:80%; max-width:374px">
